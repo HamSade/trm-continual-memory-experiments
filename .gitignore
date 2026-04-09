@@ -59,3 +59,7 @@ wandb/
 # Temporary files
 tmp/
 temp/
+
+# Guide files (temporary)
+*_guide.md
+*_setup.md
